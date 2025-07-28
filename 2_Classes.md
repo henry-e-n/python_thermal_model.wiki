@@ -1,6 +1,7 @@
 # ThermalModel - class
 *init*
-    __init__(self, stages):
+
+    init(self, stages):
         self.components = stages["components"]
         self.stage_temps = stages["stage_details"]
         self.total_power = stages["total_power"]
