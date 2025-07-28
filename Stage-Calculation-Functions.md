@@ -1,78 +1,78 @@
 ## calculate_power_function(details, stage_temps, A_L = False)
-### Description:
+*Description:*
 Calculate the power function for a given component.
 
-### Arguments:
+*Arguments:*
 * details (dict): The details of the component.
 * stage_temps (dict): The temperature details of the stage.
 * A_L (bool, optional): Whether to use the A/L value. Defaults to False.
 
-### Returns:
+*Returns:*
 * ppu (float): The calculated power per unit.
 
 
 ***
 
 ## get_all_powers(components, stage_details):
-### Description:
+*Description:*
 Calculate the total power for all components in each stage.
 
-### Arguments:
+*Arguments:*
 * components (dict): The component details.
 * stage_details (dict): The stage temperature details.
 
-### Returns:
+*Returns:*
 * components (dict): The updated component details with power calculations.
 
 ***
 
 ## calculate_coax_power(details, stage_temp):
-### Description:
+*Description:*
 Calculate the power for coaxial components.
 
-### Arguments:
+*Arguments:*
 * details (dict): The details of the coaxial component.
 * stage_temp (dict): The temperature details of the stage.
 
-### Returns:
+*Returns:*
 * power_per_part (float): The calculated power per part for the coaxial component.
 
 ***
 
 ## get_sum_variance(output_data):
-### Description:
+*Description:*
 Calculate the sum variance for the output data.
 
-### Arguments:
+*Arguments:*
 * output_data (dict): The output data containing stage details and total power.
 
-### Returns:
+*Returns:*
 * SumVariance: The calculated sum variance for each stage.
 * cooling_details_dict: A dictionary containing cooling details.
 
 ***
 
 ## cooling_power(TempOut, TempIn, Power4k, Efficiency):
-### Description:
+*Description:*
 Calculate the cooling power based on the temperatures and efficiency.
 ### Args:
 * TempOut (float): The output temperature.
 * TempIn (float): The input temperature.
 * Power4k (float): The power at 4K.
 * Efficiency (float): The efficiency of the cooling system.
-### Returns:
+*Returns:*
 * CoolingPower (float): The calculated cooling power.
 
 ***
 
 ## optimize_tm(components_input, stage_details_input, num_points=10):
-### Description:
+*Description:*
 Optimizes a VCS cooled thermal model. Takes in components dictionary and stage details dictionary
-### Arguments:
+*Arguments:*
 * components_input (dict): The input component details.
 * stage_details_input (dict): The input stage details.
 * num_points (int): The number of points to sample for VCS temperatures.
-### Returns:
+*Returns:*
 * details (dict): The updated component details with power calculations.
 * output_data (dict): The output data containing stage details and total power.
 * grids (list): A list containing the VCS2 grid, VCS1 grid, and SumVarArr.
@@ -80,9 +80,9 @@ Optimizes a VCS cooled thermal model. Takes in components dictionary and stage d
 ***
 
 ## save_to_json_manual(components, stage_details):
-### Description:
+*Description:*
 Save the components and stage details to a JSON file.
-### Arguments:
+*Arguments:*
 * components (dict): The component details.
 * stage_details (dict): The stage temperature details.
 ###Returns:
@@ -91,13 +91,13 @@ Save the components and stage details to a JSON file.
 ***
 
 ## find_interpolation(material):
-### Description:
+*Description:*
 Check if an interpolation file exists for the given material.
 
 ### Args:
 * material (str): The name of the material to check.  
 
-### Returns:
+*Returns:*
 * bool: True if the interpolation file exists, False otherwise.
 
 ***
