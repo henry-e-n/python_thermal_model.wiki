@@ -1,4 +1,5 @@
-## calculate_power_function(details, stage_temps, A_L = False)
+## calculate_power_function
+calculate_power_function(details, stage_temps, A_L = False)
 *Description:*
 Calculate the power function for a given component.
 
@@ -13,7 +14,8 @@ Calculate the power function for a given component.
 
 ***
 
-## get_all_powers(components, stage_details):
+## get_all_powers
+get_all_powers(components, stage_details)
 *Description:*
 Calculate the total power for all components in each stage.
 
@@ -26,7 +28,8 @@ Calculate the total power for all components in each stage.
 
 ***
 
-## calculate_coax_power(details, stage_temp):
+## calculate_coax_power
+calculate_coax_power(details, stage_temp)
 *Description:*
 Calculate the power for coaxial components.
 
@@ -39,7 +42,8 @@ Calculate the power for coaxial components.
 
 ***
 
-## get_sum_variance(output_data):
+## get_sum_variance
+get_sum_variance(output_data)
 *Description:*
 Calculate the sum variance for the output data.
 
@@ -52,7 +56,8 @@ Calculate the sum variance for the output data.
 
 ***
 
-## cooling_power(TempOut, TempIn, Power4k, Efficiency):
+## cooling_power
+cooling_power(TempOut, TempIn, Power4k, Efficiency)
 *Description:*
 Calculate the cooling power based on the temperatures and efficiency.
 *Arguments:*
@@ -65,7 +70,8 @@ Calculate the cooling power based on the temperatures and efficiency.
 
 ***
 
-## optimize_tm(components_input, stage_details_input, num_points=10):
+## optimize_tm
+optimize_tm(components_input, stage_details_input, num_points=10)
 *Description:*
 Optimizes a VCS cooled thermal model. Takes in components dictionary and stage details dictionary
 *Arguments:*
@@ -79,7 +85,8 @@ Optimizes a VCS cooled thermal model. Takes in components dictionary and stage d
 
 ***
 
-## save_to_json_manual(components, stage_details):
+## save_to_json_manual
+save_to_json_manual(components, stage_details)
 *Description:*
 Save the components and stage details to a JSON file.
 *Arguments:*
@@ -90,7 +97,8 @@ Save the components and stage details to a JSON file.
 
 ***
 
-## find_interpolation(material):
+## find_interpolation
+find_interpolation(material)
 *Description:*
 Check if an interpolation file exists for the given material.
 
