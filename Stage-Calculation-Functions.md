@@ -55,7 +55,7 @@ Calculate the sum variance for the output data.
 ## cooling_power(TempOut, TempIn, Power4k, Efficiency):
 *Description:*
 Calculate the cooling power based on the temperatures and efficiency.
-### Args:
+*Arguments:*
 * TempOut (float): The output temperature.
 * TempIn (float): The input temperature.
 * Power4k (float): The power at 4K.
@@ -94,7 +94,7 @@ Save the components and stage details to a JSON file.
 *Description:*
 Check if an interpolation file exists for the given material.
 
-### Args:
+*Arguments:*
 * material (str): The name of the material to check.  
 
 *Returns:*
