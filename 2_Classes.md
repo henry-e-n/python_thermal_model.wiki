@@ -1,7 +1,7 @@
 # ThermalModel - class
 *init*
 
-    init(self, stages):
+    __init__(self, stages):
         self.components = stages["components"]
         self.stage_temps = stages["stage_details"]
         self.total_power = stages["total_power"]
@@ -76,6 +76,7 @@ Plot the thermal model for a specific stage.
 
 # Component_Inspect - class
 *init*
+
     __init__(self, model, component, stage)
 
 ## calculate_power
