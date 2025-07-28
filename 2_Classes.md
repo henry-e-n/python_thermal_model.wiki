@@ -8,7 +8,9 @@
 
 ## get_stage
 get_stage(self, name)
+
 *Description:*
+
 Returns a Stage object for the specified stage name.
 
 *Arguments:*
@@ -19,7 +21,9 @@ Returns a Stage object for the specified stage name.
 
 ## get_component 
 get_component(self, name, stage=None)
-*Description*:
+
+*Description:*
+
 Returns a Component_Inspect object for the specified component name and stage.        If stage is None, it searches all stages for the component and returns the first one found.
 
 *Arguments:*
@@ -30,14 +34,18 @@ Returns a Component_Inspect object for the specified component name and stage.  
 Component_Inspect: An object containing the component's properties and methods.
 
 ## update_all_powers 
-update_all_powers(self):
-*Description*:
+update_all_powers(self)
+
+*Description:*
+
 Updates the power for all components in the thermal model. This method iterates through all components in each stage and calculates their power based on the current stage temperatures.
 
 
 ## optimize
 optimize(self, optimization_points: int = 10)
+
 *Description*:
+
 Optimizes a VCS cooled thermal model.
 
 *Arguments:*
@@ -52,8 +60,10 @@ Optimizes a VCS cooled thermal model.
 
 ## plot_stage
 plot_stage(self, stage_name, streamlit=False)
+
 *Description*:
-* Plot the thermal model for a specific stage.
+
+Plot the thermal model for a specific stage.
 
 *Arguments:*
 * stage_name (str): The name of the stage to plot.
@@ -63,13 +73,15 @@ plot_stage(self, stage_name, streamlit=False)
 *Returns:*
 * Figure: The plotted figure.
 
-# Component_Inspect
+# Component_Inspect - class
 *init*
     __init__(self, model, component, stage)
 
 ## calculate_power
-calculate_power(self):
+calculate_power(self)
+
 *Description:*
+
 Calculate the power function for the given component.
 
 *Arguments:*
@@ -79,6 +91,7 @@ Calculate the power function for the given component.
 
 ## plot
 *Description:*
+
 Plot the thermal conductivity of the component. This method uses the component's properties to determine the appropriate plotting method.
 *Returns:*
 * integral_plot (fig): The plotted figure.
