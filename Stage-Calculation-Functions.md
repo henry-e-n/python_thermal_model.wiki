@@ -79,3 +79,25 @@ Optimizes a VCS cooled thermal model. Takes in components dictionary and stage d
 
 ***
 
+## save_to_json_manual(components, stage_details):
+### Description:
+Save the components and stage details to a JSON file.
+### Arguments:
+* components (dict): The component details.
+* stage_details (dict): The stage temperature details.
+###Returns:
+* output_data (dict): A dictionary containing the components, stage details, and total power.
+
+***
+
+## find_interpolation(material):
+### Description:
+Check if an interpolation file exists for the given material.
+
+### Args:
+* material (str): The name of the material to check.  
+
+### Returns:
+* bool: True if the interpolation file exists, False otherwise.
+
+***
